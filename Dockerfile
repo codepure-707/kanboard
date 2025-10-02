@@ -1,4 +1,4 @@
-FROM alpine:3.21
+FROM alpine:3.22.1
 
 LABEL org.opencontainers.image.source https://github.com/kanboard/kanboard
 LABEL org.opencontainers.image.title=Kanboard
